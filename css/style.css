@@ -9,7 +9,7 @@
     --border: #3a3449;
     --max-width: 1100px;
 }
-
+/*//every hexadecimal  of a certain length is a color code that can be replaced coolors.co should have different color dsipalys and has the hex color codes as well*/
 * {
     box-sizing: border-box;
 }
